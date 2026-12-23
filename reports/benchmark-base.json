@@ -1,0 +1,98 @@
+{
+  "synthetic_test": true,
+  "raw_audio_saved": false,
+  "checks": {
+    "model_present": true,
+    "vad_rejects_silence": true,
+    "saved_summary": true,
+    "complete": true
+  },
+  "languages": {
+    "en": {
+      "tts_seconds": 0.01600000000325963,
+      "text": "Hello, my name is Rahul. Please ask Summon to call me tomorrow about the college assignment.",
+      "language": "en",
+      "speech_detected": true,
+      "stt_seconds": 0.5124830439999641,
+      "nonempty_recognition": true
+    },
+    "hi": {
+      "tts_seconds": 0.03200000000651926,
+      "text": "",
+      "language": "hi",
+      "speech_detected": true,
+      "stt_seconds": 0.5031102249995456,
+      "nonempty_recognition": false
+    },
+    "bn": {
+      "tts_seconds": 0.01600000000325963,
+      "text": "Nomo scar, amadam la hul, sumo ke kala ma kefum koro tebo lo ben.",
+      "language": "bn",
+      "speech_detected": true,
+      "stt_seconds": 3.137729328000205,
+      "nonempty_recognition": true
+    }
+  },
+  "llm_metrics": {
+    "type": "metrics",
+    "llm_seconds": 17.065441859000202,
+    "ttft_seconds": 14.986501131000296,
+    "tokens_per_second": 14.811785211913644
+  },
+  "llm_reply": "Rahul, I have noted that Suman should call you tomorrow regarding your college assignment. Would you like me to confirm any other details for her?",
+  "client_ttft_seconds": 15.0,
+  "websocket_transcript": "Hello, my name is Rahul. Please ask Summon to call me tomorrow about the college assignment.",
+  "voice_pipeline": {
+    "type": "audio",
+    "tts_seconds": 0.027051154999753635,
+    "end_to_end_seconds": 4.3625474259997645
+  },
+  "summary": {
+    "caller": "Synthetic benchmark",
+    "purpose": "",
+    "message": "Please ask Suman (or Summon) to call Rahul tomorrow regarding the college assignment.",
+    "urgency": "Normal",
+    "callback_requested": false,
+    "language": "unknown"
+  },
+  "system": {
+    "memory_scope": "backend container",
+    "memory_total": 7946297344,
+    "memory_available": 6720630784,
+    "cpu_percent": 2.3,
+    "ollama_loaded_models": [
+      {
+        "name": "qwen3.5:9b",
+        "model": "qwen3.5:9b",
+        "size": 6061534735,
+        "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen35",
+          "families": [
+            "qwen35"
+          ],
+          "parameter_size": "9.7B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-12T05:20:19.5394819+05:30",
+        "size_vram": 3459357079,
+        "context_length": 2048
+      }
+    ],
+    "speech": {
+      "stt": "loaded",
+      "stt_device": "cpu",
+      "stt_compute_type": "int8",
+      "vad": "silero-onnx-cpu",
+      "tts": "espeak-ng",
+      "languages": [
+        "en",
+        "hi",
+        "bn"
+      ]
+    }
+  },
+  "host_gpu_after_test": "NVIDIA GeForce RTX 4050 Laptop GPU, 5464 MiB, 6141 MiB, 19 %"
+}
